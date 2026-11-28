@@ -6,7 +6,7 @@ Nel tempo libero scrivo guide gratuite in italiano su strumenti che mi appassion
 
 ---
 
-### 📐 [Impara SolidCraft](https://impara-solidcraft.netlify.app/)
+### [Impara SolidCraft](https://impara-solidcraft.netlify.app/)
 
 [![Impara SolidCraft](banner/impara-solidcraft.jpg)](https://impara-solidcraft.netlify.app/)
 
@@ -14,7 +14,7 @@ Guida completa e non ufficiale in italiano a [SolidCraft](https://github.com/tan
 
 [![Apri la guida](https://img.shields.io/badge/Apri%20la%20guida-impara--solidcraft.netlify.app-0c2347?style=for-the-badge)](https://impara-solidcraft.netlify.app/)
 
-### 🔌 [Impara STM32 Nucleo](https://impara-stm32nucleo.netlify.app/)
+### [Impara STM32 Nucleo](https://impara-stm32nucleo.netlify.app/)
 
 [![Impara STM32 Nucleo](banner/impara-stm32nucleo.jpg)](https://impara-stm32nucleo.netlify.app/)
 
@@ -22,7 +22,7 @@ Percorso in italiano per diventare sviluppatore embedded sulla scheda STM32 Nucl
 
 [![Apri il percorso](https://img.shields.io/badge/Apri%20il%20percorso-impara--stm32nucleo.netlify.app-0b2e22?style=for-the-badge)](https://impara-stm32nucleo.netlify.app/)
 
-### ⚡ [Impara ATtiny1626](https://impara-attiny1626.netlify.app/)
+### [Impara ATtiny1626](https://impara-attiny1626.netlify.app/)
 
 [![Impara ATtiny1626](banner/impara-attiny1626.jpg)](https://impara-attiny1626.netlify.app/)
 
